@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796892085 source:c:\users\ardac\onedrive\desktop\computer_labs\lab_9\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
